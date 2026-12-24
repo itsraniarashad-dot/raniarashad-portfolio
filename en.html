@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rania Stores</title>
+<meta name="claude:search" content="English portfolio page for an e-commerce store, website and landing page designer, with projects, packages, services, process, FAQ, a booking form, EGP prices and WhatsApp order buttons. Bold, playful design with a dotted mint background, dark teal arched sections, raised coral buttons, large outlined words and floating store mockups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800;900&family=Bebas+Neue&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--mint:#E3F4F1;--dot:#B6E2DA;--pet:#0D3B3A;--pet2:#0A2F2E;--cor:#FF6B57;--corD:#C8432F;--corL:#FFC4BA;--yel:#FFD23F;--cream:#FFF8EE;--tq:#22B8A6;--tqL:#A6E6DC;--ink:#0D2B2A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color:var(--ink);font:17px/1.7 'Tajawal',system-ui,sans-serif;overflow-x:clip;background:radial-gradient(var(--dot) 1.6px,transparent 1.9px) 0 0/34px 34px,var(--mint)}
+h1,h2,h3{font-family:'Alexandria','Tajawal',sans-serif;line-height:1.15;margin:0;font-weight:900}
+a{color:inherit;text-decoration:none}
+.w{max-width:1100px;margin:0 auto;padding-inline:max(5vw,18px)}
+.b3{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:12px 34px;border-radius:999px;font:800 19px 'Alexandria';background:var(--cor);color:#fff;box-shadow:0 9px 0 var(--corD);transition:transform .15s,box-shadow .15s;cursor:pointer;border:0}
+.b3:hover{transform:translateY(-2px);box-shadow:0 11px 0 var(--corD)}.b3:active{transform:translateY(7px);box-shadow:0 2px 0 var(--corD)}
+.b3.dk{background:var(--pet2);box-shadow:0 9px 0 #000}.b3.dk:hover{box-shadow:0 11px 0 #000}
+.eye{display:block;font:400 clamp(22px,3vw,30px)/1 'Bebas Neue',sans-serif;letter-spacing:.32em;color:var(--cor);margin-bottom:12px}
+.h2{font-size:clamp(40px,7vw,64px)}
+.arch{position:relative;border-radius:clamp(56px,12vw,140px) clamp(56px,12vw,140px) 0 0;margin-top:-60px;padding-block:clamp(90px,12vw,140px) clamp(100px,12vw,150px);overflow:hidden}
+.ghost{position:absolute;top:clamp(30px,5vw,50px);inset-inline-start:-10px;font:400 clamp(110px,20vw,230px)/.9 'Bebas Neue',sans-serif;color:transparent;-webkit-text-stroke:2px var(--gs,#1E5755);white-space:nowrap;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-60px)}}
+@keyframes bob{50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.lang{position:fixed;top:24px;inset-inline-end:16px;z-index:80;background:#fff;color:var(--pet);font:800 15px 'Alexandria';padding:10px 18px;border-radius:999px;box-shadow:0 6px 18px #0d3b3a30;min-height:44px;display:inline-flex;align-items:center}
+.burger{position:fixed;top:16px;inset-inline-start:16px;z-index:80;width:64px;height:64px;border-radius:50%;background:var(--cor);border:0;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px #0d3b3a40}
+.ov{position:fixed;inset:0;z-index:70;background:var(--pet2);display:none;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:90px 20px 30px}
+.ov.on{display:flex}.ov a{font:800 clamp(26px,6vw,40px) 'Alexandria';color:var(--cream);padding:6px 16px}.ov a:hover{color:var(--cor)}
+.ov small{font:400 18px 'Bebas Neue';letter-spacing:.3em;color:var(--tq);margin-inline-start:10px}
+</style>
+<a class="lang" href="index.html" hreflang="ar" lang="ar">العربية</a>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="ov" id="ov" aria-label="Menu">
+<a href="#home">Home<small>HOME</small></a><a href="#about">About<small>HELLO</small></a><a href="#work">My projects<small>PROJECTS</small></a><a href="#packages">Store plans<small>PLANS</small></a><a href="#services">What I do<small>WHAT I DO</small></a><a href="#landing">Landing pages<small>SALES PAGES</small></a><a href="#portfolio">Portfolio<small>YOUR LINK</small></a><a href="#process">Process<small>STEPS</small></a><a href="#faq">FAQ<small>FAQ</small></a><a href="#book">Book your project<small>BOOK</small></a><a href="#contact">Contact<small>SAY HI</small></a>
+</nav>
+
+<style>
+.hero{position:relative;text-align:center;padding:40px 0 60px;overflow:hidden}
+.logo{width:96px;height:96px;margin:0 auto 26px;border-radius:26px;background:#fff;border:3px solid var(--tqL);display:grid;place-items:center;box-shadow:0 14px 30px #0d3b3a1f}
+.logo img{width:80px;height:80px;display:block}
+.pill{display:inline-block;background:var(--pet2);color:var(--yel);font:700 clamp(15px,2.4vw,19px) 'Tajawal';padding:10px 26px;border-radius:999px;margin-bottom:24px;position:relative;z-index:2}
+.hero h1{font-size:clamp(44px,9vw,86px);line-height:1.18;text-shadow:0 6px 0 var(--corL);position:relative;z-index:2}
+.hero h1 em{font-style:normal;color:var(--cor);text-shadow:0 6px 0 #F9A596}
+.hero p{font-size:clamp(20px,3vw,26px);margin:22px auto 40px;font-weight:500;position:relative;z-index:2}
+.archimg{position:relative;width:min(520px,82vw);aspect-ratio:4/5;margin:0 auto;border-radius:999px 999px 30px 30px;border:5px solid var(--cor);outline:10px solid var(--cream);background:linear-gradient(170deg,#BDEDE5,#7FD3C6 60%,#22B8A6);overflow:hidden;box-shadow:0 30px 60px #0d3b3a33}
+.archimg .me{position:absolute;width:88%;height:auto;inset-inline-start:6%;top:7%;filter:drop-shadow(0 18px 30px #0a2f2e55);animation:bob 8s ease-in-out infinite}
+.archimg .ph{position:absolute;inset-inline-start:7%;bottom:5%;width:31%;aspect-ratio:9/18.5;background:#0A2F2E;border-radius:24px;padding:3%;box-shadow:0 20px 40px #0a2f2e70;animation:bob 6s ease-in-out infinite}
+.archimg .ph2{inset-inline-start:auto;inset-inline-end:7%;bottom:8%;width:26%;animation-delay:-3s;--r:4deg;transform:rotate(4deg)}
+.tile{position:absolute;width:clamp(74px,12vw,120px);aspect-ratio:1;background:#fff;border:3px solid var(--tqL);border-radius:24px;padding:7px;box-shadow:0 18px 30px #0d3b3a26;animation:bob 5s ease-in-out infinite;z-index:1}
+.tile .scr{border-radius:14px}
+.t1{top:150px;inset-inline-end:8%;--r:-6deg;transform:rotate(-6deg)}.t2{top:300px;inset-inline-start:6%;--r:5deg;transform:rotate(5deg);animation-delay:-2s}
+.t3{top:58%;inset-inline-end:4%;--r:-4deg;transform:rotate(-4deg);animation-delay:-1s}.t4{top:74%;inset-inline-start:5%;--r:6deg;transform:rotate(6deg);animation-delay:-3s}
+.scr{width:100%;height:100%;background:#fff;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.scr .tb{height:7%;min-height:5px}.scr .hd{height:9%;min-height:8px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #0001}.scr .hd i{width:28%;height:38%;border-radius:4px}
+.scr .bn{flex:0 0 40%;position:relative;overflow:hidden}.scr .bn::before{content:"";position:absolute;width:46%;aspect-ratio:1;border-radius:50%;background:#ffffff70;inset-inline-end:8%;top:14%}
+.scr .bn::after{content:"";position:absolute;inset-inline-start:9%;bottom:16%;width:30%;height:12%;border-radius:20px;background:#fff}
+.scr .gr{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6%;padding:6%}.scr .gr span{border-radius:6px}
+.hero .b3{margin-top:56px;position:relative;z-index:2}
+@media(max-width:600px){.t1{top:120px}.t2{top:250px}}
+</style>
+<section class="hero" id="home">
+<div class="w">
+<div class="logo"><img src="rania.webp" alt="Rania" width="80" height="80"></div>
+<span class="pill">Online Stores · Websites ✦ Landing Pages</span>
+<h1>Your brand deserves<br>a store <em>worthy</em> of it</h1>
+<p>From an idea in your head to a store ready to take orders</p>
+<div class="archimg" aria-hidden="true">
+<img class="me" src="rania.webp" alt="" width="720" height="720">
+<div class="ph"><div class="scr" data-m="1"></div></div>
+<div class="ph ph2"><div class="scr" data-m="3"></div></div>
+</div>
+<a class="b3" href="#packages">See packages</a>
+</div>
+<div class="tile t1" aria-hidden="true"><div class="scr" data-m="2"></div></div>
+<div class="tile t2" aria-hidden="true"><div class="scr" data-m="4"></div></div>
+<div class="tile t3" aria-hidden="true"><div class="scr" data-m="1"></div></div>
+<div class="tile t4" aria-hidden="true"><div class="scr" data-m="5"></div></div>
+</section>
+
+<style>
+.show{position:relative;padding:20px 0 80px;overflow:hidden}
+.show .ghost{position:relative;display:block;top:0;-webkit-text-stroke-color:var(--corL);margin-bottom:-30px}
+.frame{position:relative;background:var(--cream);border-radius:40px;padding:14px;box-shadow:0 14px 0 #0d3b3a22,0 30px 60px #0d3b3a22}
+.stage{position:relative;background:var(--pet2);border-radius:30px;aspect-ratio:4/4.4;max-height:640px;width:100%;overflow:hidden}
+.stage .bg{position:absolute;inset:0;background:radial-gradient(500px 300px at 70% 20%,#1F6B67,transparent 70%)}
+.vlap{position:absolute;inset-inline-start:6%;top:14%;width:72%;aspect-ratio:16/11;background:#062221;border-radius:16px;padding:2.4%;transform:rotate(-8deg);box-shadow:0 30px 60px #0008;overflow:hidden}
+.vph{position:absolute;inset-inline-end:7%;bottom:8%;width:34%;aspect-ratio:9/19;background:#062221;border-radius:30px;padding:2.6%;transform:rotate(6deg);box-shadow:0 30px 60px #000a;overflow:hidden}
+.roll{height:100%;border-radius:12px;overflow:hidden;background:#fff}.vph .roll{border-radius:22px}
+.long{animation:roll 9s ease-in-out infinite alternate}
+@keyframes roll{0%,12%{transform:translateY(0)}88%,100%{transform:translateY(-58%)}}
+.live{position:absolute;top:22px;inset-inline-start:22px;background:var(--yel);color:var(--pet2);font:400 20px/1 'Bebas Neue';letter-spacing:.12em;padding:10px 18px;border-radius:999px;z-index:3;display:flex;gap:8px;align-items:center}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--cor);animation:blink 1.2s infinite}@keyframes blink{50%{opacity:.2}}
+.long .scr{height:auto}.long .bn{height:150px;flex:none}.vph .long .bn{height:120px}.long .gr{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px}.vph .long .gr{grid-template-columns:repeat(2,minmax(0,1fr))}.long .gr span{aspect-ratio:3/4}
+.roll img.lg{width:100%;display:block;animation:rimg 16s ease-in-out infinite alternate}@keyframes rimg{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(-67%)}}
+.long .ttl{height:14px;width:40%;margin:16px auto 0;border-radius:8px;background:#0d3b3a22}
+</style>
+<section class="show" aria-label="Animated preview">
+<div class="w">
+<span class="ghost" aria-hidden="true">IN MOTION</span>
+<div class="frame"><div class="stage">
+<div class="bg"></div>
+<span class="live"><i></i>LIVE PREVIEW</span>
+<div class="vlap"><div class="roll"><img src="volt.webp" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block"></div></div>
+<div class="vph"><div class="roll"><img class="lg" src="tiny_long.webp" alt=""></div></div>
+</div></div>
+</div>
+</section>
+
+<style>
+#about{text-align:center;padding:30px 0 120px}
+#about h2 span{color:var(--tq)}
+#about p{font-size:clamp(19px,2.6vw,23px);max-width:640px;margin:18px auto 0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:28px}
+.chips span{background:#fff;border:2px solid var(--tqL);border-radius:999px;padding:8px 18px;font-weight:700}
+</style>
+<section id="about">
+<div class="w">
+<span class="eye">HELLO</span>
+<h2 class="h2">I’m Rania, a store &amp; web designer <span>✦</span></h2>
+<p>I design online stores, websites and landing pages that turn your idea into a brand ready to sell, on the platform that fits your business and budget.</p>
+<div class="chips"><span>Shopify</span><span>WordPress</span><span>EasyOrders</span><span>WooCommerce</span><span>and any other platform</span></div>
+</div>
+</section>
+
+<style>
+.dark{background:var(--pet);color:var(--cream)}
+.dark .h2{color:var(--cream)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 4px 24px;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:center;flex:0 0 min(380px,80vw)}
+.wcard{background:var(--cream);border:4px solid var(--cor);border-radius:44px;overflow:hidden;color:var(--ink);transition:transform .3s}
+.wcard:hover{transform:translateY(-6px) rotate(-1deg)}
+.wtop{background:var(--tqL);height:330px;display:flex;justify-content:center;padding-top:20px}
+.wtop .ph{width:58%;background:#0A2F2E;border-radius:26px 26px 0 0;padding:8px 8px 0}
+.pv{height:100%;border-radius:18px 18px 0 0;background:linear-gradient(165deg,#FFF8EE,#FFE1DB);display:flex;flex-direction:column;align-items:center;padding:34px 16px 0;gap:10px}.pv b{font:900 clamp(26px,7vw,40px)/1.1 'Alexandria';color:var(--cor);text-align:center}.pv small{font-weight:700;color:var(--pet)}.pv i{display:block;width:90%;height:40px;border-radius:14px;background:#fff;box-shadow:0 4px 10px #0d3b3a14}
+.shot{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:18px 18px 0 0}
+.slot{height:100%;border-radius:18px 18px 0 0;background:#E9F6F3;border:2px dashed #8FD3C8;border-bottom:0;display:grid;place-items:center;text-align:center;padding:16px;color:#3B6664;font-weight:700}
+.wbot{padding:22px 26px 28px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.wbot h3{font:400 40px/1 'Bebas Neue';letter-spacing:.02em}
+.tag{background:#FFE1DB;color:var(--corD);font-weight:800;padding:6px 18px;border-radius:999px}
+.wbot .b3{min-height:50px;font-size:17px;padding:10px 26px}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:28px;margin-top:20px}
+.ctrl button{width:72px;height:72px;border-radius:50%;border:3px solid var(--cor);background:transparent;color:var(--cor);cursor:pointer;display:grid;place-items:center;transition:.2s}.ctrl button:hover{background:var(--cor);color:#fff}
+.ctrl output{font:700 28px 'Alexandria';direction:ltr;min-width:90px;text-align:center}
+.mid{text-align:center;margin-top:44px}
+.note{font-size:14px;opacity:.75;text-align:center;margin-top:16px}
+</style>
+<section class="arch dark" id="work">
+<span class="ghost" aria-hidden="true">PROJECTS</span>
+<div class="w" style="position:relative">
+<span class="eye">MY PROJECTS</span>
+<h2 class="h2">My projects</h2>
+<div class="rail" id="r1" style="margin-top:36px"></div>
+<div class="ctrl"><button data-r="r1" data-d="-1" aria-label="Previous"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><output id="c1">1 / 7</output><button data-r="r1" data-d="1" aria-label="Next"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+<div class="mid"><a class="b3" href="https://wa.me/201029504224?text=Hi%20Rania,%20I%27d%20like%20to%20see%20all%20your%20work">Ask for all projects</a></div>
+</div>
+</section>
+
+<style>
+#packages{margin-top:0;border-radius:0;padding-top:clamp(120px,16vw,170px);background:var(--pet)}
+#packages .ghost{-webkit-text-stroke-color:#1E5755}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.5vw,24px);margin-top:44px}
+.plan{border-radius:clamp(26px,4vw,44px);padding:clamp(20px,3.4vw,36px) clamp(16px,3vw,32px);display:flex;flex-direction:column;gap:12px;color:var(--ink);position:relative}
+.plan h3{font:400 clamp(34px,5vw,48px)/1 'Bebas Neue';letter-spacing:.02em}
+.pr{font:900 clamp(30px,5.4vw,52px)/1 'Alexandria'}
+.du{font-weight:800;opacity:.8;font-size:clamp(15px,2vw,18px)}
+.plan ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:10px;flex:1;font-size:clamp(15px,2vw,18px);font-weight:500}
+.plan li{display:flex;gap:8px;align-items:flex-start}.plan li::before{content:"✦";color:var(--sc,var(--cor));flex:none;font-size:20px;line-height:1.3}
+.plan .b3{width:100%;min-height:52px;font-size:clamp(15px,2vw,18px);padding:10px 14px;margin-top:14px}
+.p1{background:var(--cream)}.p2{background:var(--cor);color:#fff;--sc:var(--yel)}.p3{background:var(--tqL)}.p4{background:var(--pet2);color:var(--cream);border:3px solid var(--tq);--sc:var(--yel)}
+.badge{align-self:flex-start;background:var(--yel);color:var(--pet2);font-weight:800;padding:6px 18px;border-radius:999px;font-size:clamp(14px,1.8vw,17px)}
+@media(max-width:420px){.plan{padding:18px 14px}.plan ul{gap:8px}}
+</style>
+<section class="arch" id="packages">
+<span class="ghost" aria-hidden="true">PRICING</span>
+<div class="w" style="position:relative;color:var(--cream)">
+<span class="eye">STORE PLANS</span>
+<h2 class="h2" style="color:var(--cream)">Store plans</h2>
+<div class="plans" id="plans"></div>
+<div class="terms"><span>✦ Fixed prices</span><span>✦ 50% deposit via InstaPay to book</span><span>✦ Two free revisions</span></div>
+</div>
+</section>
+
+<style>
+#services{background:var(--cream)}
+#services .ghost{-webkit-text-stroke-color:var(--corL)}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;margin-top:44px}
+.sv{background:linear-gradient(160deg,#fff,#E3F6F2);border:2px solid var(--tqL);border-radius:36px;padding:26px 28px 30px;box-shadow:0 12px 0 var(--tqL);display:flex;flex-direction:column;gap:8px;position:relative;transition:transform .2s}
+.sv:hover{transform:translateY(-4px)}
+.sv b{align-self:flex-start;background:var(--tq);color:#fff;font:700 16px 'Alexandria';padding:3px 14px;border-radius:999px;direction:ltr}
+.sv .st{position:absolute;inset-inline-end:26px;top:26px;color:var(--cor);font-size:34px;line-height:1}
+.sv h3{font:800 clamp(20px,2.6vw,24px) 'Alexandria';margin-top:8px}.sv h3 small{display:block;font:400 18px/1.2 'Bebas Neue';letter-spacing:.12em;color:var(--tq);margin-top:4px}
+.sv p{margin:0;font-size:17px}
+@media(max-width:640px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="arch" id="services">
+<span class="ghost" aria-hidden="true">CRAFT</span>
+<div class="w" style="position:relative">
+<span class="eye">WHAT I DO</span>
+<h2 class="h2">What I do</h2>
+<div class="svc" id="svc"></div>
+</div>
+</section>
+
+<style>
+#landing{background:var(--tq);color:#fff}
+#landing .ghost{-webkit-text-stroke-color:#5ED0C2}
+#landing .eye{color:var(--yel)}
+.offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
+.of{background:var(--cream);color:var(--ink);border-radius:40px;padding:30px;display:flex;flex-direction:column;gap:10px}
+.of.x{background:var(--pet2);color:var(--cream);border:3px solid var(--yel)}
+.of h3{font:400 40px/1 'Bebas Neue'}.of .pr{text-align:start;direction:rtl}.of p{margin:0}.of .b3{align-self:flex-start;margin-top:8px}
+.of .du{color:var(--cor)}.of.x .du{color:var(--yel)}
+.fan{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px 6px 30px;scrollbar-width:none}.fan::-webkit-scrollbar{display:none}
+.fan figure{margin:0;flex:0 0 min(240px,62vw);scroll-snap-align:center;text-align:center}
+.fan .ph{aspect-ratio:9/18.5;background:var(--pet2);border-radius:38px;padding:9px;box-shadow:0 24px 40px #0a2f2e55;transition:transform .3s}
+.fan figure:nth-child(odd) .ph{transform:rotate(-3deg)}.fan figure:nth-child(even) .ph{transform:rotate(3deg) translateY(16px)}
+.fan figure:hover .ph{transform:rotate(0) translateY(-8px)}
+.fan .scr{border-radius:30px}
+.lpw{height:100%;border-radius:30px;overflow:hidden;position:relative;background:#fff}
+.lpm{font-family:'Tajawal',sans-serif;direction:ltr;text-align:center;animation:lps 18s ease-in-out infinite alternate}
+.fan figure:hover .lpm,.fan figure:hover .lpi{animation-play-state:paused}
+.lpi{width:100%;display:block;animation:lps 18s ease-in-out infinite alternate}
+@keyframes lps{0%,10%{transform:translateY(0)}90%,100%{transform:translateY(calc(-100% + 470px))}}
+.lpm .an{font-size:9.5px;font-weight:800;padding:5px 6px;color:#fff}
+.lpm .hd{font:900 15px 'Alexandria';padding:9px 0;letter-spacing:.06em}
+.lpm .hr{padding:14px 14px 18px}
+.lpm .pim{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:18px;margin:0 0 12px;box-shadow:0 8px 18px #0000001f}
+.lpm .hr svg{width:120px;height:120px;display:block;margin:0 auto 8px;filter:drop-shadow(0 10px 14px #0003)}
+.lpm h4{font:900 18px/1.25 'Alexandria';margin:0 0 6px}
+.lpm p{font-size:11px;margin:0 0 10px;line-height:1.5;opacity:.85}
+.lpm .pz{display:flex;justify-content:center;align-items:baseline;gap:8px;margin-bottom:10px}.lpm .pz b{font:900 20px 'Alexandria'}.lpm .pz s{font-size:11px;opacity:.6}
+.lpm .bt{display:block;margin:0 auto;width:80%;padding:9px;border-radius:999px;font:800 12px 'Alexandria';color:#fff}
+.lpm .tm{display:flex;justify-content:center;gap:5px;margin:12px 0 0}.lpm .tm span{background:#0000000f;border-radius:8px;padding:4px 7px;font:800 11px 'Alexandria'}.lpm .tm small{display:block;font-size:7.5px;font-weight:500}
+.lpm .fs{padding:14px 14px 6px;display:grid;gap:8px;text-align:start}
+.lpm .fs div{display:flex;gap:8px;align-items:center;background:#fff;border-radius:12px;padding:8px 10px;font-size:11px;font-weight:700;box-shadow:0 3px 8px #0000000d}
+.lpm .fs i{flex:none;width:22px;height:22px;border-radius:8px;display:grid;place-items:center;color:#fff;font-style:normal;font-size:12px}
+.lpm h5{font:800 13px 'Alexandria';margin:14px 0 8px}
+.lpm .st{display:flex;justify-content:center;gap:6px;padding:0 10px}.lpm .st div{flex:1;background:#fff;border-radius:12px;padding:8px 4px;font-size:9.5px;font-weight:700;box-shadow:0 3px 8px #0000000d}.lpm .st b{display:block;font:900 15px 'Alexandria'}
+.lpm .fm{margin:14px 12px 0;background:#fff;border-radius:16px;padding:12px;display:grid;gap:7px;box-shadow:0 4px 12px #00000012}
+.lpm .fm span{display:block;height:26px;border-radius:9px;background:#f2f2f2;text-align:start;padding:5px 10px;font-size:10px;color:#888}
+.lpm .ft{padding:14px;font-size:9px;opacity:.6}
+.fan figcaption{margin-top:30px;font-weight:800;font-size:18px}.fan figcaption small{display:block;font-weight:500;opacity:.85}
+@media(max-width:700px){.offers{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="arch" id="landing">
+<span class="ghost" aria-hidden="true">ONE PAGE</span>
+<div class="w" style="position:relative">
+<span class="eye">SALES PAGES</span>
+<h2 class="h2">Landing pages that sell</h2>
+<div class="offers">
+<div class="of"><h3>LANDING PAGE</h3><span class="pr">2,000 EGP</span><span class="du">Delivered in 2 days</span><p>A professional single-product page, mobile-friendly, with an attractive layout and a clear order button, ready for ads.</p><a class="b3" href="https://wa.me/201029504224?text=Hi%20Rania,%20I%27d%20like%20to%20order%20a%20landing%20page">Order it</a></div>
+<div class="of x"><h3>SAME DAY ⚡</h3><span class="pr">3,000 EGP</span><span class="du">Same-day delivery, within 3 to 6 hours</span><p>Ad going live today? Priority turnaround and a fast design with the same quality.</p><a class="b3" href="https://wa.me/201029504224?text=Hi%20Rania,%20I%27d%20like%20to%20order%20a%20SAME%20DAY%20landing%20page">Order it now</a></div>
+</div>
+<div class="fan" id="fan"></div>
+<p class="note" style="color:#fff">Concept designs for product ideas ✦ swipe to see more</p>
+</div>
+</section>
+
+<style>
+#portfolio .ghost{-webkit-text-stroke-color:#1E5755}
+#portfolio .lead{font-size:clamp(19px,2.6vw,23px);max-width:620px;margin:14px 0 0;opacity:.9}
+.pfs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
+.pfc{border-radius:44px;padding:32px;display:flex;flex-direction:column;gap:10px}
+.pfc h3{font:400 clamp(40px,5vw,52px)/1 'Bebas Neue'}
+.pfc .pr{text-align:start}
+.pfc ul{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:10px;font-size:18px;font-weight:700;flex:1}
+.pfc li{display:flex;gap:10px}.pfc li::before{content:"✦";color:var(--yel);flex:none}
+.pfc .b3{margin-top:18px}
+.q1{background:var(--cor);color:#fff}.q1 .pr{color:var(--yel)}
+.q2{background:var(--cream);color:var(--ink)}.q2 li::before{color:var(--cor)}
+@media(max-width:700px){.pfs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="arch dark" id="portfolio">
+<span class="ghost" aria-hidden="true">YOUR LINK</span>
+<div class="w" style="position:relative">
+<span class="eye">PERSONAL WEBSITES</span>
+<h2 class="h2">A portfolio in your name ✦</h2>
+<p class="lead">A personal website that showcases your work and services, in one link you can share with your clients.</p>
+<div class="pfs">
+<div class="pfc q1"><h3>PORTFOLIO</h3><span class="pr">1,500 EGP</span><ul><li>Designed around your identity</li><li>Mobile-friendly</li><li>Showcase of your work and services</li><li>Social and WhatsApp links</li><li>One link ready to share</li></ul><a class="b3 dk" href="https://wa.me/201029504224?text=Hi%20Rania,%20I%27d%20like%20a%20portfolio">Get a portfolio</a></div>
+<div class="pfc q2"><h3>COMPANY SITE</h3><span class="pr" style="color:var(--cor)">8,000 EGP</span><ul><li>Home, About, Services and Contact pages</li><li>Works on every screen</li><li>Domain connection</li><li>WhatsApp button and contact form</li><li>Extra pages at an additional cost</li></ul><a class="b3" href="https://wa.me/201029504224?text=Hi%20Rania,%20I%27d%20like%20a%20website%20for%20my%20company">Get a website</a></div>
+</div>
+</div>
+</section>
+
+<style>
+#process{background:radial-gradient(var(--dot) 1.6px,transparent 1.9px) 0 0/34px 34px,var(--mint)}
+#process .ghost{-webkit-text-stroke-color:var(--corL)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:44px;counter-reset:s}
+.step{background:#fff;border:3px solid var(--pet);border-radius:36px;padding:28px 24px;box-shadow:0 10px 0 var(--pet);position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--cor);color:#fff;font:900 26px 'Alexandria';margin-bottom:16px;box-shadow:0 5px 0 var(--corD)}
+.step h3{font-size:21px;font-weight:800}.step p{margin:8px 0 0;font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="arch" id="process">
+<span class="ghost" aria-hidden="true">STEPS</span>
+<div class="w" style="position:relative">
+<span class="eye">TOGETHER</span>
+<h2 class="h2">How we work together</h2>
+<div class="steps">
+<div class="step"><h3>Send me your idea</h3><p>Message me on WhatsApp and tell me about your brand and products.</p></div>
+<div class="step"><h3>We pick a platform & package</h3><p>Together we pick the platform and package that fit your business and budget.</p></div>
+<div class="step"><h3>I start building</h3><p>I design and set up the store, and show you the work for your feedback.</p></div>
+<div class="step"><h3>You get a ready store</h3><p>A store ready to take orders, which you can manage yourself.</p></div>
+</div>
+</div>
+</section>
+
+<style>
+.terms{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:34px;font-weight:800;color:var(--yel)}
+#faq{background:var(--cream)}
+#faq .ghost{-webkit-text-stroke-color:var(--corL)}
+.plat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:34px 0 30px}
+.plat3 div{background:#fff;border:2px solid var(--tqL);border-radius:28px;padding:20px}
+.plat3 h3{font:400 30px/1 'Bebas Neue';letter-spacing:.04em;color:var(--pet)}.plat3 b{display:block;color:var(--cor);font-size:15px;margin:6px 0}.plat3 p{margin:0;font-size:15.5px}
+.qa{display:grid;gap:12px}
+.qa details{background:#fff;border-radius:22px;padding:0 22px;box-shadow:0 6px 0 var(--tqL)}
+.qa summary{cursor:pointer;list-style:none;font:800 18px 'Alexandria';padding:18px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";color:var(--cor);font-size:28px;line-height:1;flex:none;transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa p{margin:0 0 18px;font-size:16.5px}
+@media(max-width:760px){.plat3{grid-template-columns:minmax(0,1fr)}}
+#book{background:var(--pet);color:var(--cream)}
+#book .ghost{-webkit-text-stroke-color:#1E5755}
+#book .lead{font-size:clamp(18px,2.4vw,21px);opacity:.9;max-width:620px;margin:12px 0 0}
+.bf{background:var(--cream);color:var(--ink);border-radius:40px;padding:clamp(22px,4vw,40px);margin-top:36px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.bf label{display:flex;flex-direction:column;gap:6px;font-weight:800;font-size:16px}
+.bf .full{grid-column:1/-1}
+.bf input,.bf select,.bf textarea{font:500 16px 'Tajawal';padding:13px 16px;border:2px solid var(--tqL);border-radius:16px;background:#fff;color:var(--ink);min-height:50px;width:100%}
+.bf textarea{min-height:90px;resize:vertical}
+.bf input:focus,.bf select:focus,.bf textarea:focus{outline:none;border-color:var(--cor)}
+.bf .chk{flex-direction:row;align-items:flex-start;gap:10px;font-weight:600;font-size:15.5px;background:#FFF1EC;border-radius:16px;padding:14px}
+.bf .chk input{width:22px;height:22px;min-height:0;flex:none;accent-color:var(--cor);margin-top:3px}
+.bf .b3{justify-self:start}
+.bf .err{color:var(--corD);font-weight:800;min-height:1.5em}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.steps3 div{background:var(--pet2);border-radius:22px;padding:16px;font-weight:700;font-size:15.5px}.steps3 b{display:block;color:var(--yel);font:900 22px 'Alexandria'}
+@media(max-width:700px){.bf{grid-template-columns:minmax(0,1fr)}.steps3{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="arch" id="faq">
+<span class="ghost" aria-hidden="true">ASK ME</span>
+<div class="w" style="position:relative">
+<span class="eye">GOOD TO KNOW</span>
+<h2 class="h2">Frequently asked questions</h2>
+<div class="plat3">
+<div><h3>SHOPIFY</h3><b>For stores with many products</b><p>The most powerful platform, with online payments and lots of apps. Monthly subscription in USD.</p></div>
+<div><h3>EASYORDERS</h3><b>For ad-driven, cash-on-delivery sales</b><p>Great for one product or a small range, with a cheaper subscription.</p></div>
+<div><h3>CUSTOM PAGE</h3><b>For a landing page or portfolio</b><p>A custom-coded page, with no monthly subscription and no shopping cart.</p></div>
+</div>
+<div class="qa">
+<details><summary>Not sure which platform to choose?</summary><p>You don’t need to know. Pick "Help me choose" in the booking form, tell me about your business and how many products you have, and I’ll recommend the best fit.</p></details>
+<details><summary>How do booking and payment work?</summary><p>Book through the form below and I’ll send you my InstaPay details on WhatsApp. Pay a 50% deposit to start, and the rest on delivery.</p></details>
+<details><summary>When does the delivery time start?</summary><p>Once I receive the deposit and all the content I need from you, like photos and product details.</p></details>
+<details><summary>What do I need to prepare?</summary><p>Your logo, product photos, names, prices and descriptions, and your contact and shipping details. If you don’t have everything ready, I’ll tell you exactly what’s needed.</p></details>
+<details><summary>Who pays for the platform and domain?</summary><p>The store owner pays for the platform subscription and domain. They are not included in the package price unless the package says otherwise.</p></details>
+<details><summary>What if I want changes after the design?</summary><p>Every package includes two free revision rounds. Further changes are charged depending on their size.</p></details>
+<details><summary>Will I be able to manage the store myself?</summary><p>Yes, I’ll show you how to add products and track orders. The ALL-IN package includes two online training sessions and one month of WhatsApp support.</p></details>
+<details><summary>Can I get a discount?</summary><p>Prices are fixed. If your budget is smaller, choose a smaller package and upgrade later.</p></details>
+</div>
+</div>
+</section>
+
+<section class="arch" id="book">
+<span class="ghost" aria-hidden="true">BOOK NOW</span>
+<div class="w" style="position:relative">
+<span class="eye">START YOUR PROJECT</span>
+<h2 class="h2">Book your project</h2>
+<p class="lead">Fill in your details and a ready-made message will be sent to me on WhatsApp. I’ll send you my InstaPay details for the deposit, and we start as soon as it arrives.</p>
+<div class="steps3"><div><b>1</b>Fill in the form</div><div><b>2</b>Pay a 50% deposit via InstaPay</div><div><b>3</b>We get started</div></div>
+<form class="bf" id="bf" novalidate>
+<label>Name<input id="f-name" name="name" autocomplete="name" required></label>
+<label>Brand or business name<input id="f-brand" name="brand" required></label>
+<label>Service<select id="f-pkg" name="pkg" required>
+<option value="">Choose a service</option>
+<option>SPARK · 4,000 EGP</option><option>GROW · 6,000 EGP</option><option>BOOST · 8,000 EGP</option><option>ALL-IN · 15,000 EGP</option>
+<option>SINGLE PAGE · 2,000 EGP</option><option>SAME DAY · 3,000 EGP</option><option>PORTFOLIO · 1,500 EGP</option><option>COMPANY SITE · 8,000 EGP</option><option>Not sure, help me choose</option>
+</select></label>
+<label>Platform<select id="f-plat" name="plat">
+<option>Help me choose</option><option>Shopify</option><option>EasyOrders</option><option>Custom-coded page</option><option>Another platform</option>
+</select></label>
+<label>Product type<input id="f-type" name="type" placeholder="e.g. clothes, cosmetics"></label>
+<label>Approx. number of products<input id="f-count" name="count" inputmode="numeric" placeholder="e.g. 25"></label>
+<label class="full">Other details (optional)<textarea id="f-notes" name="notes" placeholder="Anything I should know, or a link to your current store"></textarea></label>
+<label class="chk full"><input type="checkbox" id="f-ok" required>I agree that prices are fixed, booking requires a 50% deposit via InstaPay, and only two free revision rounds are included.</label>
+<p class="err full" id="f-err" role="alert"></p>
+<button class="b3 full" type="submit">Send booking request on WhatsApp</button>
+</form>
+</div>
+</section>
+
+<style>
+#contact{background:var(--cor);color:#fff;text-align:center;padding-bottom:120px}
+#contact h2{font-size:clamp(46px,9vw,84px);text-shadow:0 6px 0 var(--corD)}
+#contact p{font-size:clamp(20px,3vw,26px);font-weight:700;margin:18px 0 40px}
+#contact .tile{border-color:#FFD3CB}
+.soc{display:flex;justify-content:center;gap:18px;margin-top:56px}
+.soc a{width:76px;height:76px;border-radius:50%;background:var(--cream);color:var(--cor);display:grid;place-items:center;box-shadow:0 8px 0 var(--pet2);transition:transform .15s}.soc a:hover{transform:translateY(-3px)}
+.soc+small{display:block;margin-top:22px;font-weight:700;opacity:.9}
+.tel{display:block;font:800 clamp(24px,4vw,32px) 'Alexandria';margin-top:14px;direction:ltr}
+.c1{top:110px;inset-inline-start:4%;--r:-6deg;transform:rotate(-6deg)}.c2{top:90px;inset-inline-end:8%;--r:5deg;transform:rotate(5deg);animation-delay:-2s}.c3{bottom:110px;inset-inline-start:10%;--r:4deg;transform:rotate(4deg);animation-delay:-1s}.c4{bottom:140px;inset-inline-end:6%;--r:-5deg;transform:rotate(-5deg);animation-delay:-3s}
+footer{background:var(--pet2);color:var(--cream);text-align:center;padding:34px 18px;font-weight:700}
+.wa{position:fixed;bottom:20px;inset-inline-end:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 0 #128C4B;animation:pulse 2.6s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+</style>
+<section class="arch" id="contact">
+<div class="tile c1" aria-hidden="true"><div class="scr" data-m="0"></div></div>
+<div class="tile c2" aria-hidden="true"><div class="scr" data-m="2"></div></div>
+<div class="tile c3" aria-hidden="true"><div class="scr" data-m="4"></div></div>
+<div class="tile c4" aria-hidden="true"><div class="scr" data-m="3"></div></div>
+<div class="w" style="position:relative;z-index:2;padding-top:60px">
+<h2>Got an idea?<br>Let’s start</h2>
+<p>Send me your idea ✦ and I’ll turn it into a store worthy of your brand</p>
+<a class="b3 dk" href="https://wa.me/201029504224?text=Hi%20Rania,%20I%27d%20like%20to%20start%20a%20project">Start your project</a>
+<div class="soc">
+<a href="https://wa.me/201029504224" aria-label="WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1.5 2 1c-.5 1.5-1.5 2-3 1.5-3-1-5-3-6-6-.5-1.5 0-2.5 1.5-3l1 2z"/></svg></a>
+<a href="https://www.facebook.com/share/1DURhzi3XK/" aria-label="Facebook"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h-3a4 4 0 0 0-4 4v3H6v4h2v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2z"/></svg></a>
+<a href="https://www.tiktok.com/@webbyron" aria-label="TikTok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.5 2.8 2.4 4.6 5 5"/></svg></a>
+</div>
+<small>WhatsApp · Facebook · TikTok @webbyron</small>
+<a class="tel" href="https://wa.me/201029504224">010 2950 4224</a>
+</div>
+</section>
+<footer>✦ Rania · Stores &amp; Websites Designer © 2026</footer>
+<a class="wa" href="https://wa.me/201029504224?text=Hi%20Rania" aria-label="Message me on WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.5l1-1.5 2 1c-.5 1.5-1.5 2-3 1.5-3-1-5-3-6-6-.5-1.5 0-2.5 1.5-3l1 2z"/></svg></a>
+
+<script>
+{
+const P=[
+{tb:'#0D3B3A',bn:'linear-gradient(130deg,#FFC4BA,#FFE9C9)',it:'#FCE7E2'},
+{tb:'#22B8A6',bn:'linear-gradient(130deg,#A6E6DC,#E8F8F4)',it:'#E3F4F1'},
+{tb:'#2B2B2B',bn:'linear-gradient(130deg,#D9D2C5,#F4EFE6)',it:'#EFEAE2'},
+{tb:'#C8432F',bn:'linear-gradient(130deg,#FF9A85,#FFD2A6)',it:'#FFEDE7'},
+{tb:'#5B4B8A',bn:'linear-gradient(130deg,#CFC4F2,#F0ECFC)',it:'#EEEAFB'},
+{tb:'#6E7F3A',bn:'linear-gradient(130deg,#D6E3A8,#F3F6E3)',it:'#EEF2DC'}];
+const inner=(p,n=4)=>`<div class="tb" style="background:${p.tb}"></div><div class="hd"><i style="background:${p.tb}"></i></div><div class="bn" style="background:${p.bn}"></div><div class="gr">${'<span style="background:'+p.it+'"></span>'.repeat(n)}</div>`;
+for(const s of document.querySelectorAll('.scr[data-m]'))s.innerHTML=inner(P[+s.dataset.m]);
+const SH=['lamma.webp','babyshop.webp','nour.webp','onde.webp','volt.webp','tiny.webp','gedo.webp'];let k=0;
+for(const s of document.querySelectorAll('.tile .scr,.archimg .scr')){s.innerHTML=`<img src="${SH[k++%SH.length]}" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top;display:block">`}
+for(const l of document.querySelectorAll('[data-long]')){const p=P[0];l.innerHTML=`<div class="scr">${inner(p,0)}<div class="ttl"></div><div class="gr">${'<span style="background:'+p.it+'"></span>'.repeat(9)}</div><div class="bn" style="background:${P[3].bn}"></div><div class="ttl"></div><div class="gr">${'<span style="background:'+P[1].it+'"></span>'.repeat(9)}</div></div>`}
+
+const WA='https://wa.me/201029504224?text=';
+const proj=[{n:'LAMMA',ar:'Lamma',t:'Events & services',u:'https://lmmaa.com/ar',d:'lmmaa.com',img:'lamma.webp'},{n:'BABY SHOP BY ASIL',ar:'Baby Shop by Asil',t:'Kidswear & pajamas',d:'Shopify store',u:'https://babyshopbyasil.myshopify.com/',img:'babyshop.webp'},{n:'GEDO FROZEN',ar:'Gedo Frozen',t:'Digital menu & WhatsApp orders',d:'Digital menu',img:'gedo.webp'},{n:'VOLT',ar:'Volt',t:'Electronics',d:'Shopify store',img:'volt.webp'},{n:'NOUR ATELIER',ar:'Nour Atelier',t:'Menswear',d:'Shopify store',img:'nour.webp'},{n:'TINY HUGS',ar:'Tiny Hugs',t:'Kidswear',d:'Shopify store',img:'tiny.webp'},{n:'ONDE',ar:'ONDE',t:'Hair serum',d:'Shopify store',img:'onde.webp'}];
+const empty=`<article class="wcard"><div class="wtop"><div class="ph"><div class="slot">Store screenshot</div></div></div><div class="wbot"><h3>STORE NAME</h3><span class="tag">Category</span><a class="b3" href="#work">View store</a></div></article>`;
+document.getElementById('r1').innerHTML=proj.map(x=>`<article class="wcard"><div class="wtop"><div class="ph">${x.img?`<img class="shot" src="${x.img}" alt="${x.ar}" loading="lazy">`:`<div class="pv"><b>${x.ar}</b><small>${x.d}</small><i></i><i></i><i></i></div>`}</div></div><div class="wbot"><h3>${x.n}</h3><span class="tag">${x.t}</span>${x.u?`<a class="b3" href="${x.u}" target="_blank" rel="noopener">Visit site</a>`:`<a class="b3" href="${WA+encodeURIComponent('Hi Rania, I’d like something like '+x.ar)}">Get one like it</a>`}</div></article>`).join('');
+
+const plans=[
+{c:'p1',n:'SPARK',p:'4,000',d:'6 days',f:['Full store setup','Up to 10 products uploaded','Collections organized','Payment & shipping setup'],b:'Start with this',bt:'dk'},
+{c:'p2',n:'GROW',p:'6,000',d:'5 days',f:['Up to 20 products uploaded','Domain connection','Store images & banners','Products & collections organized'],b:'Choose package',bt:'dk',bad:'Most popular'},
+{c:'p3',n:'BOOST',p:'8,000',d:'4 days',f:['Up to 30 products uploaded','Domain connection','Basic SEO','Google Search setup'],b:'Choose package',bt:''},
+{c:'p4',n:'ALL-IN',p:'15,000',d:'7 days',f:['Up to 50 products uploaded','Domain purchase & connection','SEO & Google setup','Two online training sessions (1 hour each)','One month of WhatsApp support during working hours'],b:'Get the full package',bt:'',bad:'The complete package ✦'}];
+document.getElementById('plans').innerHTML=plans.map(x=>`<div class="plan ${x.c}">${x.bad?`<span class="badge">${x.bad}</span>`:''}<h3>${x.n}</h3><span class="pr">EGP ${x.p}</span><span class="du">Delivery: ${x.d}</span><ul>${x.f.map(i=>`<li>${i}</li>`).join('')}</ul><a class="b3 ${x.bt}" href="#book" data-pkg="${x.n}">${x.b}</a></div>`).join('');
+
+const sv=[['Full store design','STORE DESIGN','A store with a clear identity that reflects your brand.'],['Landing pages','LANDING PAGES','A single-product page built for sales and ads.'],['Store setup','STORE SETUP','Payments, shipping and every launch setting.'],['Product upload & organization','PRODUCTS','Organized products and collections that are easy to browse.'],['Domain connection','DOMAIN','Your store on your own domain.'],['Images & banners','VISUALS','Images and banners that match your brand colors.'],['Basic SEO','SEO','Basic optimization to help your store get found.'],['Any platform','ANY PLATFORM','Shopify, WordPress, EasyOrders and more.']];
+document.getElementById('svc').innerHTML=sv.map((s,i)=>`<div class="sv"><span class="st" aria-hidden="true">✦</span><b>${String(i+1).padStart(2,'0')}</b><h3>${s[0]}<small>${s[1]}</small></h3><p>${s[2]}</p></div>`).join('');
+
+const SV={
+serum:(a,b)=>`<svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="gs" x1="0" x2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><ellipse cx="60" cy="112" rx="30" ry="5" fill="#0002"/><rect x="38" y="42" width="44" height="68" rx="12" fill="url(#gs)"/><rect x="44" y="50" width="8" height="50" rx="4" fill="#fff6"/><rect x="48" y="26" width="24" height="18" rx="4" fill="#2b2b2b"/><rect x="53" y="8" width="14" height="20" rx="7" fill="#444"/><rect x="45" y="66" width="30" height="22" rx="4" fill="#fffc"/></svg>`,
+watch:(a,b)=>`<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="114" rx="28" ry="4" fill="#0002"/><rect x="44" y="4" width="32" height="34" rx="8" fill="${b}"/><rect x="44" y="82" width="32" height="34" rx="8" fill="${b}"/><rect x="30" y="30" width="60" height="60" rx="18" fill="#1d1d1f"/><rect x="36" y="36" width="48" height="48" rx="13" fill="${a}"/><circle cx="60" cy="60" r="14" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="60 30" stroke-linecap="round"/><rect x="90" y="52" width="5" height="16" rx="2" fill="#1d1d1f"/></svg>`,
+bag:(a,b)=>`<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="112" rx="40" ry="5" fill="#0002"/><path d="M40 44c0-14 8-24 20-24s20 10 20 24" fill="none" stroke="${b}" stroke-width="6" stroke-linecap="round"/><path d="M22 44h76l-8 64H30z" fill="${a}"/><path d="M22 44h76l-2 14H24z" fill="#0001"/><rect x="52" y="58" width="16" height="10" rx="3" fill="${b}"/></svg>`,
+candle:(a,b)=>`<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="112" rx="34" ry="5" fill="#0002"/><path d="M60 14c8 10 8 18 0 24-8-6-8-14 0-24z" fill="#FFB020"/><rect x="58" y="36" width="4" height="12" fill="#333"/><rect x="30" y="46" width="60" height="64" rx="10" fill="${a}"/><rect x="30" y="46" width="60" height="12" rx="6" fill="${b}"/><rect x="40" y="70" width="40" height="22" rx="4" fill="#fff9"/></svg>`,
+phones:(a,b)=>`<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="112" rx="38" ry="5" fill="#0002"/><path d="M26 66V58a34 34 0 0 1 68 0v8" fill="none" stroke="${b}" stroke-width="8" stroke-linecap="round"/><rect x="16" y="60" width="24" height="40" rx="10" fill="${a}"/><rect x="80" y="60" width="24" height="40" rx="10" fill="${a}"/><rect x="22" y="68" width="8" height="24" rx="4" fill="#fff5"/></svg>`};
+const lps=[
+{n:'GLOWA',img:'p_glowa.webp',cat:'Skincare',p:'serum',bg:'#FCEBEA',ac:'#E2627A',a:'#F4A6B4',b:'#E2627A',h:'Glowing skin from week one',d:'Vitamin C serum for brighter, more even skin.',pr:'349',old:'499',f:['Gentle formula for daily use','Lightweight, absorbs fast','30 ml lasts two months']},
+{n:'PULSE',img:'p_pulse.webp',cat:'Electronics',p:'watch',bg:'#E8F0FF',ac:'#2F5BEA',a:'#2F5BEA',b:'#9DB4F5',h:'A smartwatch that tracks your day',d:'Heart rate, steps, sleep and notifications, with a week-long battery.',pr:'899',old:'1,299',f:['Clear screen even in sunlight','Water resistant','One-year warranty']},
+{n:'LINA BAGS',img:'p_lina.webp',cat:'Fashion',p:'bag',bg:'#F6EEE4',ac:'#8A5A3B',a:'#C89B76',b:'#8A5A3B',h:'A stylish, practical everyday bag',d:'Durable faux leather with room for everything you need.',pr:'550',old:'750',f:['3 inner pockets','Adjustable strap','Available in 4 colors']},
+{n:'AROMA',img:'p_aroma.webp',cat:'Decor & gifts',p:'candle',bg:'#F3EEFB',ac:'#7B5AC9',a:'#C9B6F0',b:'#7B5AC9',h:'A scent that calms your home',d:'Scented candle with natural extracts, burns for up to 40 hours.',pr:'250',old:'320',f:['Natural ingredients','Gift-ready box','5 different scents']},
+{n:'BASSO',img:'p_basso.webp',cat:'Audio',p:'phones',bg:'#EAF7EF',ac:'#1E9E5A',a:'#1E9E5A',b:'#2B2B2B',h:'Pure sound, no wires',d:'Bluetooth headphones with noise cancelling and a 30-hour battery.',pr:'749',old:'990',f:['Noise cancelling','Clear mic for calls','Fast charging']}];
+const mini=x=>`<div class="lpw"><div class="lpm" style="background:${x.bg};color:#1d1d1f"><div class="an" style="background:${x.ac}">Free shipping for a limited time · Cash on delivery</div><div class="hd" style="background:#fff;color:${x.ac}">${x.n}</div><div class="hr"><img class="pim" src="${x.img}" alt="${x.n}"><h4>${x.h}</h4><p>${x.d}</p><div class="pz"><b style="color:${x.ac}">${x.pr} EGP</b><s>${x.old} EGP</s></div><span class="bt" style="background:${x.ac}">Order now</span><div class="tm"><span>02<small>hr</small></span><span>45<small>min</small></span><span>18<small>sec</small></span></div></div><div class="fs">${x.f.map(f=>`<div><i style="background:${x.ac}">✓</i>${f}</div>`).join('')}</div><h5>Order in 3 steps</h5><div class="st"><div><b style="color:${x.ac}">1</b>Enter your details</div><div><b style="color:${x.ac}">2</b>We confirm with you</div><div><b style="color:${x.ac}">3</b>Delivered to your door</div></div><div class="fm"><span>Name</span><span>Phone number</span><span>Address</span><span class="bt" style="background:${x.ac};height:auto;width:100%;text-align:center;color:#fff">Confirm order</span></div><div class="ft">${x.n} © 2026</div></div></div>`;
+document.getElementById('fan').innerHTML=lps.map(x=>`<figure><div class="ph">${mini(x)}</div><figcaption>${x.n}<small>${x.cat}</small></figcaption></figure>`).join('');
+
+
+const fp=document.getElementById('f-pkg');
+for(const a of document.querySelectorAll('[data-pkg]'))a.addEventListener('click',()=>{const o=[...fp.options].find(o=>o.text.startsWith(a.dataset.pkg));if(o)fp.value=o.value});
+document.getElementById('bf').addEventListener('submit',e=>{e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();const er=document.getElementById('f-err');
+if(!v('f-name')||!v('f-brand')||!v('f-pkg')){er.textContent='Please enter your name and business name, and choose a service.';return}
+if(!document.getElementById('f-ok').checked){er.textContent='Please agree to the booking terms.';return}
+er.textContent='';
+const msg=['Hi Rania, I’d like to book a project:','Name: '+v('f-name'),'Business: '+v('f-brand'),'Service: '+v('f-pkg'),'Platform: '+v('f-plat'),v('f-type')?'Product type: '+v('f-type'):'',v('f-count')?'Number of products: '+v('f-count'):'',v('f-notes')?'Details: '+v('f-notes'):'','I agree to the booking terms (50% deposit via InstaPay, two free revisions). Please send me your InstaPay details.'].filter(Boolean).join('\n');
+const l=document.createElement('a');l.href=WA+encodeURIComponent(msg);l.target='_blank';l.rel='noopener';document.body.appendChild(l);l.click();l.remove();});
+const r1=document.getElementById('r1'),c1=document.getElementById('c1');
+const upd=()=>{const k=r1.children;let best=0,bd=1e9;const mid=r1.getBoundingClientRect().left+r1.clientWidth/2;for(let i=0;i<k.length;i++){const b=k[i].getBoundingClientRect();const d=Math.abs(b.left+b.width/2-mid);if(d<bd){bd=d;best=i}}c1.textContent=(best+1)+' / '+k.length};
+r1.addEventListener('scroll',()=>requestAnimationFrame(upd));upd();
+for(const b of document.querySelectorAll('.ctrl button')){b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.r);const card=r.children[0].getBoundingClientRect().width+18;r.scrollBy({left:(+b.dataset.d)*card,behavior:'smooth'})})}
+
+const bg=document.getElementById('burger'),ov=document.getElementById('ov');
+const ic=['<path d="M4 7h16M4 12h16M4 17h16"/>','<path d="M6 6l12 12M18 6 6 18"/>'];
+const tog=o=>{ov.classList.toggle('on',o);bg.setAttribute('aria-expanded',o);bg.querySelector('svg').innerHTML=ic[o?1:0];document.body.style.overflow=o?'hidden':''};
+bg.addEventListener('click',()=>tog(!ov.classList.contains('on')));
+for(const a of ov.querySelectorAll('a'))a.addEventListener('click',()=>tog(false));
+}
+</script>
+</body>
+</html>
